@@ -38,13 +38,13 @@ jobs:
 
       - name: Vygenerovat přehled
         env:
-          FILM_PATTERN: odyss
+          FILM_PATTERN: dun
           AUDITORIUM_PATTERN: imax
           # Kritérium "hratelného" termínu: aspoň MIN_SEATS volných míst
           # od řady MIN_ROW dál, u projekcí od FROM_HOUR. Nemusí být vedle sebe.
-          MIN_ROW: "5"
-          MIN_SEATS: "3"
-          FROM_HOUR: "16"
+          MIN_ROW: "7"
+          MIN_SEATS: "17"
+          FROM_HOUR: "18"
         run: python3 dashboard.py
 
       - name: Commitnout stránku
