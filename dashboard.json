@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T04:00:11",
+ "generated": "2026-12-31T12:29:59",
  "criteria": {
   "min_row": 7,
   "min_seats": 17,
@@ -8,48 +8,6 @@
  "film": "Duna: část třetí",
  "film_link": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
  "screenings": [
-  {
-   "datetime": "2026-12-31T09:20:00",
-   "date": "2026-12-31",
-   "time": "09:20",
-   "weekday": 3,
-   "cinema": "Praha Flora, OC FLORA",
-   "auditorium": "IMAX VOLVO",
-   "booking": "https://tickets.cinemacity.cz/order/301991",
-   "attrs": [
-    "12-plus",
-    "2d",
-    "70-mm",
-    "action",
-    "adventure",
-    "drama",
-    "first-subbed-lang-cs",
-    "sci-fi",
-    "subbed"
-   ],
-   "hall_size": 385,
-   "free_regular": 120,
-   "free_accessible": 6,
-   "per_row": {
-    "1": 23,
-    "2": 23,
-    "3": 22,
-    "4": 11,
-    "5": 9,
-    "6": 4,
-    "7": 6,
-    "8": 9,
-    "9": 6,
-    "10": 3,
-    "11": 4
-   },
-   "max_row": 12,
-   "good_seats": 28,
-   "best_block": 4,
-   "detail": "řada 7: 32–35 (4 vedle sebe), 26, 2 · řada 8: 1–4 (4 vedle sebe), 36–38 (3 vedle sebe), 14–15 · řada 9: 36–38 (3 vedle sebe), 1–3 (3 vedle sebe) · řada 10: 1–2, 38 · řada 11: 1–3 (3 vedle sebe), 36",
-   "late": false,
-   "match": false
-  },
   {
    "datetime": "2026-12-31T12:40:00",
    "date": "2026-12-31",
@@ -70,24 +28,24 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 86,
+   "free_regular": 77,
    "free_accessible": 5,
    "per_row": {
     "1": 23,
-    "2": 23,
+    "2": 20,
     "3": 18,
-    "4": 12,
+    "4": 9,
     "5": 2,
-    "6": 4,
+    "6": 3,
     "7": 1,
     "8": 0,
     "9": 0,
-    "10": 3
+    "10": 1
    },
    "max_row": 12,
-   "good_seats": 4,
-   "best_block": 2,
-   "detail": "řada 7: 1 · řada 10: 32–33, 1",
+   "good_seats": 2,
+   "best_block": 1,
+   "detail": "řada 7: 1 · řada 10: 1",
    "late": false,
    "match": false
   },
@@ -111,14 +69,14 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 77,
+   "free_regular": 67,
    "free_accessible": 6,
    "per_row": {
     "1": 21,
-    "2": 19,
-    "3": 13,
-    "4": 9,
-    "5": 7,
+    "2": 16,
+    "3": 14,
+    "4": 5,
+    "5": 3,
     "6": 3,
     "7": 1,
     "8": 1,
@@ -153,7 +111,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 104,
+   "free_regular": 106,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -165,13 +123,13 @@
     "7": 2,
     "8": 4,
     "9": 6,
-    "10": 5,
+    "10": 7,
     "11": 3
    },
    "max_row": 12,
-   "good_seats": 20,
+   "good_seats": 22,
    "best_block": 3,
-   "detail": "řada 7: 1–2 · řada 8: 37–38, 1–2 · řada 9: 36–38 (3 vedle sebe), 1–3 (3 vedle sebe) · řada 10: 36–38 (3 vedle sebe), 1–2 · řada 11: 37–38, 1",
+   "detail": "řada 7: 1–2 · řada 8: 37–38, 1–2 · řada 9: 36–38 (3 vedle sebe), 1–3 (3 vedle sebe) · řada 10: 36–38 (3 vedle sebe), 7–8, 1–2 · řada 11: 37–38, 1",
    "late": false,
    "match": false
   },
@@ -195,25 +153,25 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 90,
+   "free_regular": 85,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
     "2": 23,
-    "3": 19,
+    "3": 16,
     "4": 11,
     "5": 5,
     "6": 4,
     "7": 0,
-    "8": 3,
+    "8": 1,
     "9": 0,
     "10": 1,
     "11": 1
    },
    "max_row": 12,
-   "good_seats": 5,
-   "best_block": 3,
-   "detail": "řada 8: 1–3 (3 vedle sebe) · řada 10: 38 · řada 11: 3",
+   "good_seats": 3,
+   "best_block": 1,
+   "detail": "řada 8: 1 · řada 10: 38 · řada 11: 3",
    "late": false,
    "match": false
   },
@@ -237,13 +195,13 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 108,
+   "free_regular": 106,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
     "2": 23,
     "3": 21,
-    "4": 15,
+    "4": 13,
     "5": 7,
     "6": 5,
     "7": 4,
@@ -278,14 +236,14 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 146,
+   "free_regular": 145,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
     "2": 23,
     "3": 26,
     "4": 16,
-    "5": 12,
+    "5": 11,
     "6": 9,
     "7": 8,
     "8": 7,
@@ -320,7 +278,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 110,
+   "free_regular": 109,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -330,15 +288,15 @@
     "5": 9,
     "6": 3,
     "7": 4,
-    "8": 7,
+    "8": 6,
     "9": 4,
     "10": 3,
     "11": 4
    },
    "max_row": 12,
-   "good_seats": 22,
+   "good_seats": 21,
    "best_block": 4,
-   "detail": "řada 7: 32–35 (4 vedle sebe) · řada 8: 35–38 (4 vedle sebe), 1–2, 28 · řada 9: 1–3 (3 vedle sebe), 38 · řada 10: 1–2, 38 · řada 11: 1–3 (3 vedle sebe), 36",
+   "detail": "řada 7: 32–35 (4 vedle sebe) · řada 8: 35–38 (4 vedle sebe), 1–2 · řada 9: 1–3 (3 vedle sebe), 38 · řada 10: 1–2, 38 · řada 11: 1–3 (3 vedle sebe), 36",
    "late": false,
    "match": false
   },
@@ -362,7 +320,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 109,
+   "free_regular": 107,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -375,12 +333,12 @@
     "8": 6,
     "9": 4,
     "10": 3,
-    "11": 4
+    "11": 2
    },
    "max_row": 12,
-   "good_seats": 20,
+   "good_seats": 18,
    "best_block": 3,
-   "detail": "řada 7: 33–35 (3 vedle sebe) · řada 8: 36–38 (3 vedle sebe), 1–3 (3 vedle sebe) · řada 9: 36–38 (3 vedle sebe), 1 · řada 10: 36–38 (3 vedle sebe) · řada 11: 37–38, 1–2",
+   "detail": "řada 7: 33–35 (3 vedle sebe) · řada 8: 36–38 (3 vedle sebe), 1–3 (3 vedle sebe) · řada 9: 36–38 (3 vedle sebe), 1 · řada 10: 36–38 (3 vedle sebe) · řada 11: 1–2",
    "late": false,
    "match": false
   },
@@ -404,11 +362,11 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 87,
+   "free_regular": 86,
    "free_accessible": 5,
    "per_row": {
     "1": 23,
-    "2": 23,
+    "2": 22,
     "3": 16,
     "4": 10,
     "5": 9,
@@ -446,25 +404,25 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 157,
+   "free_regular": 154,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
     "2": 23,
     "3": 23,
     "4": 16,
-    "5": 15,
+    "5": 13,
     "6": 10,
     "7": 11,
     "8": 12,
     "9": 6,
-    "10": 9,
+    "10": 8,
     "11": 9
    },
    "max_row": 12,
-   "good_seats": 47,
+   "good_seats": 46,
    "best_block": 6,
-   "detail": "řada 7: 1–6 (6 vedle sebe), 31–35 (5 vedle sebe) · řada 8: 33–38 (6 vedle sebe), 1–6 (6 vedle sebe) · řada 9: 35–38 (4 vedle sebe), 1–2 · řada 10: 35–38 (4 vedle sebe), 1–4 (4 vedle sebe), 12 · řada 11: 1–5 (5 vedle sebe), 35–38 (4 vedle sebe)",
+   "detail": "řada 7: 1–6 (6 vedle sebe), 31–35 (5 vedle sebe) · řada 8: 33–38 (6 vedle sebe), 1–6 (6 vedle sebe) · řada 9: 35–38 (4 vedle sebe), 1–2 · řada 10: 35–38 (4 vedle sebe), 1–4 (4 vedle sebe) · řada 11: 1–5 (5 vedle sebe), 35–38 (4 vedle sebe)",
    "late": true,
    "match": true
   },
@@ -573,25 +531,25 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 128,
+   "free_regular": 119,
    "free_accessible": 3,
    "per_row": {
     "1": 23,
     "2": 23,
-    "3": 22,
+    "3": 16,
     "4": 13,
     "5": 9,
-    "6": 8,
+    "6": 6,
     "7": 5,
-    "8": 6,
+    "8": 5,
     "9": 7,
     "10": 5,
     "11": 7
    },
    "max_row": 12,
-   "good_seats": 30,
+   "good_seats": 29,
    "best_block": 4,
-   "detail": "řada 7: 1–4 (4 vedle sebe), 35 · řada 8: 36–38 (3 vedle sebe), 3–5 (3 vedle sebe) · řada 9: 1–4 (4 vedle sebe), 36–38 (3 vedle sebe) · řada 10: 1–4 (4 vedle sebe), 38 · řada 11: 35–38 (4 vedle sebe), 1–3 (3 vedle sebe)",
+   "detail": "řada 7: 1–4 (4 vedle sebe), 35 · řada 8: 36–38 (3 vedle sebe), 10, 3 · řada 9: 1–4 (4 vedle sebe), 36–38 (3 vedle sebe) · řada 10: 1–4 (4 vedle sebe), 38 · řada 11: 35–38 (4 vedle sebe), 1–3 (3 vedle sebe)",
    "late": false,
    "match": false
   },
@@ -700,7 +658,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 224,
+   "free_regular": 223,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -712,14 +670,14 @@
     "7": 15,
     "8": 19,
     "9": 18,
-    "10": 19,
+    "10": 18,
     "11": 18,
     "12": 2
    },
    "max_row": 12,
-   "good_seats": 91,
+   "good_seats": 90,
    "best_block": 10,
-   "detail": "řada 7: 1–8 (8 vedle sebe), 29–35 (7 vedle sebe) · řada 8: 29–38 (10 vedle sebe), 1–9 (9 vedle sebe) · řada 9: 29–38 (10 vedle sebe), 1–8 (8 vedle sebe) · řada 10: 29–38 (10 vedle sebe), 1–8 (8 vedle sebe), 11 · řada 11: 1–10 (10 vedle sebe), 31–38 (8 vedle sebe) · řada 12: 1–2",
+   "detail": "řada 7: 1–8 (8 vedle sebe), 29–35 (7 vedle sebe) · řada 8: 29–38 (10 vedle sebe), 1–9 (9 vedle sebe) · řada 9: 29–38 (10 vedle sebe), 1–8 (8 vedle sebe) · řada 10: 29–38 (10 vedle sebe), 1–8 (8 vedle sebe) · řada 11: 1–10 (10 vedle sebe), 31–38 (8 vedle sebe) · řada 12: 1–2",
    "late": false,
    "match": false
   },
@@ -743,7 +701,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 216,
+   "free_regular": 215,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -755,14 +713,14 @@
     "7": 16,
     "8": 17,
     "9": 16,
-    "10": 18,
+    "10": 17,
     "11": 15,
     "12": 4
    },
    "max_row": 12,
-   "good_seats": 86,
-   "best_block": 10,
-   "detail": "řada 7: 27–35 (9 vedle sebe), 1–7 (7 vedle sebe) · řada 8: 1–9 (9 vedle sebe), 33–38 (6 vedle sebe), 29–30 · řada 9: 31–38 (8 vedle sebe), 1–8 (8 vedle sebe) · řada 10: 1–10 (10 vedle sebe), 31–38 (8 vedle sebe) · řada 11: 30–38 (9 vedle sebe), 1–6 (6 vedle sebe) · řada 12: 19–21 (3 vedle sebe), 1",
+   "good_seats": 85,
+   "best_block": 9,
+   "detail": "řada 7: 27–35 (9 vedle sebe), 1–7 (7 vedle sebe) · řada 8: 1–9 (9 vedle sebe), 33–38 (6 vedle sebe), 29–30 · řada 9: 31–38 (8 vedle sebe), 1–8 (8 vedle sebe) · řada 10: 1–9 (9 vedle sebe), 31–38 (8 vedle sebe) · řada 11: 30–38 (9 vedle sebe), 1–6 (6 vedle sebe) · řada 12: 19–21 (3 vedle sebe), 1",
    "late": false,
    "match": false
   },
@@ -914,7 +872,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 220,
+   "free_regular": 218,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -925,15 +883,15 @@
     "6": 15,
     "7": 16,
     "8": 19,
-    "9": 16,
+    "9": 14,
     "10": 12,
     "11": 17,
     "12": 1
    },
    "max_row": 12,
-   "good_seats": 81,
+   "good_seats": 79,
    "best_block": 10,
-   "detail": "řada 7: 28–35 (8 vedle sebe), 1–8 (8 vedle sebe) · řada 8: 1–10 (10 vedle sebe), 30–38 (9 vedle sebe) · řada 9: 30–38 (9 vedle sebe), 1–7 (7 vedle sebe) · řada 10: 33–38 (6 vedle sebe), 1–6 (6 vedle sebe) · řada 11: 1–9 (9 vedle sebe), 31–38 (8 vedle sebe) · řada 12: 4",
+   "detail": "řada 7: 28–35 (8 vedle sebe), 1–8 (8 vedle sebe) · řada 8: 1–10 (10 vedle sebe), 30–38 (9 vedle sebe) · řada 9: 32–38 (7 vedle sebe), 1–7 (7 vedle sebe) · řada 10: 33–38 (6 vedle sebe), 1–6 (6 vedle sebe) · řada 11: 1–9 (9 vedle sebe), 31–38 (8 vedle sebe) · řada 12: 4",
    "late": false,
    "match": false
   },
@@ -999,7 +957,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 197,
+   "free_regular": 195,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -1012,13 +970,13 @@
     "8": 11,
     "9": 12,
     "10": 12,
-    "11": 15,
+    "11": 13,
     "12": 2
    },
    "max_row": 12,
-   "good_seats": 64,
+   "good_seats": 62,
    "best_block": 8,
-   "detail": "řada 7: 29–35 (7 vedle sebe), 1–5 (5 vedle sebe) · řada 8: 33–38 (6 vedle sebe), 1–5 (5 vedle sebe) · řada 9: 1–7 (7 vedle sebe), 34–38 (5 vedle sebe) · řada 10: 1–7 (7 vedle sebe), 34–38 (5 vedle sebe) · řada 11: 1–8 (8 vedle sebe), 32–38 (7 vedle sebe) · řada 12: 3, 1",
+   "detail": "řada 7: 29–35 (7 vedle sebe), 1–5 (5 vedle sebe) · řada 8: 33–38 (6 vedle sebe), 1–5 (5 vedle sebe) · řada 9: 1–7 (7 vedle sebe), 34–38 (5 vedle sebe) · řada 10: 1–7 (7 vedle sebe), 34–38 (5 vedle sebe) · řada 11: 1–8 (8 vedle sebe), 34–38 (5 vedle sebe) · řada 12: 3, 1",
    "late": true,
    "match": true
   },
@@ -1137,16 +1095,16 @@
     "4": 16,
     "5": 12,
     "6": 9,
-    "7": 8,
+    "7": 7,
     "8": 8,
-    "9": 8,
+    "9": 9,
     "10": 9,
     "11": 10
    },
    "max_row": 12,
    "good_seats": 43,
    "best_block": 5,
-   "detail": "řada 7: 32–35 (4 vedle sebe), 1–4 (4 vedle sebe) · řada 8: 1–5 (5 vedle sebe), 36–38 (3 vedle sebe) · řada 9: 35–38 (4 vedle sebe), 1–4 (4 vedle sebe) · řada 10: 1–5 (5 vedle sebe), 35–38 (4 vedle sebe) · řada 11: 34–38 (5 vedle sebe), 1–5 (5 vedle sebe)",
+   "detail": "řada 7: 1–4 (4 vedle sebe), 33–35 (3 vedle sebe) · řada 8: 1–5 (5 vedle sebe), 36–38 (3 vedle sebe) · řada 9: 35–38 (4 vedle sebe), 1–4 (4 vedle sebe), 10 · řada 10: 1–5 (5 vedle sebe), 35–38 (4 vedle sebe) · řada 11: 34–38 (5 vedle sebe), 1–5 (5 vedle sebe)",
    "late": true,
    "match": true
   },
@@ -1212,7 +1170,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 344,
+   "free_regular": 339,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -1221,17 +1179,17 @@
     "4": 32,
     "5": 32,
     "6": 29,
-    "7": 30,
+    "7": 28,
     "8": 28,
     "9": 31,
-    "10": 34,
+    "10": 31,
     "11": 34,
     "12": 19
    },
    "max_row": 12,
-   "good_seats": 176,
+   "good_seats": 171,
    "best_block": 18,
-   "detail": "řada 7: 21–35 (15 vedle sebe), 1–15 (15 vedle sebe) · řada 8: 24–38 (15 vedle sebe), 1–8 (8 vedle sebe), 11–15 (5 vedle sebe) · řada 9: 23–38 (16 vedle sebe), 1–15 (15 vedle sebe) · řada 10: 21–38 (18 vedle sebe), 1–16 (16 vedle sebe) · řada 11: 21–38 (18 vedle sebe), 1–16 (16 vedle sebe) · řada 12: 12–21 (10 vedle sebe), 1–9 (9 vedle sebe)",
+   "detail": "řada 7: 21–35 (15 vedle sebe), 1–13 (13 vedle sebe) · řada 8: 24–38 (15 vedle sebe), 1–8 (8 vedle sebe), 11–15 (5 vedle sebe) · řada 9: 23–38 (16 vedle sebe), 1–15 (15 vedle sebe) · řada 10: 1–16 (16 vedle sebe), 24–38 (15 vedle sebe) · řada 11: 21–38 (18 vedle sebe), 1–16 (16 vedle sebe) · řada 12: 12–21 (10 vedle sebe), 1–9 (9 vedle sebe)",
    "late": false,
    "match": false
   },
@@ -1255,7 +1213,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 317,
+   "free_regular": 315,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -1269,12 +1227,12 @@
     "9": 28,
     "10": 28,
     "11": 36,
-    "12": 19
+    "12": 17
    },
    "max_row": 12,
-   "good_seats": 158,
+   "good_seats": 156,
    "best_block": 18,
-   "detail": "řada 7: 25–35 (11 vedle sebe), 1–10 (10 vedle sebe) · řada 8: 1–14 (14 vedle sebe), 27–38 (12 vedle sebe) · řada 9: 25–38 (14 vedle sebe), 1–14 (14 vedle sebe) · řada 10: 25–38 (14 vedle sebe), 1–14 (14 vedle sebe) · řada 11: 21–38 (18 vedle sebe), 1–18 (18 vedle sebe) · řada 12: 12–21 (10 vedle sebe), 1–9 (9 vedle sebe)",
+   "detail": "řada 7: 25–35 (11 vedle sebe), 1–10 (10 vedle sebe) · řada 8: 1–14 (14 vedle sebe), 27–38 (12 vedle sebe) · řada 9: 25–38 (14 vedle sebe), 1–14 (14 vedle sebe) · řada 10: 25–38 (14 vedle sebe), 1–14 (14 vedle sebe) · řada 11: 21–38 (18 vedle sebe), 1–18 (18 vedle sebe) · řada 12: 12–21 (10 vedle sebe), 1–6 (6 vedle sebe), 9",
    "late": false,
    "match": false
   },
@@ -1298,7 +1256,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 207,
+   "free_regular": 208,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -1310,14 +1268,14 @@
     "7": 13,
     "8": 16,
     "9": 13,
-    "10": 13,
+    "10": 14,
     "11": 18,
     "12": 1
    },
    "max_row": 12,
-   "good_seats": 74,
+   "good_seats": 75,
    "best_block": 10,
-   "detail": "řada 7: 1–7 (7 vedle sebe), 30–35 (6 vedle sebe) · řada 8: 31–38 (8 vedle sebe), 1–8 (8 vedle sebe) · řada 9: 1–8 (8 vedle sebe), 35–38 (4 vedle sebe), 11 · řada 10: 1–8 (8 vedle sebe), 34–38 (5 vedle sebe) · řada 11: 1–10 (10 vedle sebe), 31–38 (8 vedle sebe) · řada 12: 21",
+   "detail": "řada 7: 1–7 (7 vedle sebe), 30–35 (6 vedle sebe) · řada 8: 31–38 (8 vedle sebe), 1–8 (8 vedle sebe) · řada 9: 1–8 (8 vedle sebe), 35–38 (4 vedle sebe), 11 · řada 10: 1–8 (8 vedle sebe), 34–38 (5 vedle sebe), 26 · řada 11: 1–10 (10 vedle sebe), 31–38 (8 vedle sebe) · řada 12: 21",
    "late": true,
    "match": true
   },
@@ -1341,14 +1299,14 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 299,
+   "free_regular": 297,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
     "2": 23,
     "3": 29,
     "4": 32,
-    "5": 31,
+    "5": 29,
     "6": 24,
     "7": 24,
     "8": 24,
@@ -1384,7 +1342,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 331,
+   "free_regular": 330,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -1397,13 +1355,13 @@
     "8": 28,
     "9": 27,
     "10": 28,
-    "11": 36,
+    "11": 35,
     "12": 21
    },
    "max_row": 12,
-   "good_seats": 165,
+   "good_seats": 164,
    "best_block": 21,
-   "detail": "řada 7: 23–35 (13 vedle sebe), 1–12 (12 vedle sebe) · řada 8: 25–38 (14 vedle sebe), 1–14 (14 vedle sebe) · řada 9: 25–38 (14 vedle sebe), 1–13 (13 vedle sebe) · řada 10: 1–14 (14 vedle sebe), 24–32 (9 vedle sebe), 34–38 (5 vedle sebe) · řada 11: 21–38 (18 vedle sebe), 1–18 (18 vedle sebe) · řada 12: 1–21 (21 vedle sebe)",
+   "detail": "řada 7: 23–35 (13 vedle sebe), 1–12 (12 vedle sebe) · řada 8: 25–38 (14 vedle sebe), 1–14 (14 vedle sebe) · řada 9: 25–38 (14 vedle sebe), 1–13 (13 vedle sebe) · řada 10: 1–14 (14 vedle sebe), 24–32 (9 vedle sebe), 34–38 (5 vedle sebe) · řada 11: 1–18 (18 vedle sebe), 23–38 (16 vedle sebe), 21 · řada 12: 1–21 (21 vedle sebe)",
    "late": false,
    "match": false
   },
@@ -1470,7 +1428,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 207,
+   "free_regular": 203,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -1480,16 +1438,16 @@
     "5": 19,
     "6": 12,
     "7": 13,
-    "8": 18,
+    "8": 14,
     "9": 17,
     "10": 14,
     "11": 15,
     "12": 1
    },
    "max_row": 12,
-   "good_seats": 78,
-   "best_block": 10,
-   "detail": "řada 7: 29–35 (7 vedle sebe), 1–6 (6 vedle sebe) · řada 8: 1–10 (10 vedle sebe), 31–38 (8 vedle sebe) · řada 9: 1–9 (9 vedle sebe), 31–38 (8 vedle sebe) · řada 10: 1–8 (8 vedle sebe), 33–38 (6 vedle sebe) · řada 11: 2–9 (8 vedle sebe), 32–38 (7 vedle sebe) · řada 12: 1",
+   "good_seats": 74,
+   "best_block": 9,
+   "detail": "řada 7: 29–35 (7 vedle sebe), 1–6 (6 vedle sebe) · řada 8: 31–38 (8 vedle sebe), 1–6 (6 vedle sebe) · řada 9: 1–9 (9 vedle sebe), 31–38 (8 vedle sebe) · řada 10: 1–8 (8 vedle sebe), 33–38 (6 vedle sebe) · řada 11: 2–9 (8 vedle sebe), 32–38 (7 vedle sebe) · řada 12: 1",
    "late": true,
    "match": true
   },
@@ -1513,7 +1471,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 264,
+   "free_regular": 259,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -1525,14 +1483,14 @@
     "7": 19,
     "8": 18,
     "9": 21,
-    "10": 20,
-    "11": 25,
-    "12": 12
+    "10": 19,
+    "11": 23,
+    "12": 10
    },
    "max_row": 12,
-   "good_seats": 115,
-   "best_block": 13,
-   "detail": "řada 7: 26–35 (10 vedle sebe), 1–9 (9 vedle sebe) · řada 8: 30–38 (9 vedle sebe), 1–9 (9 vedle sebe) · řada 9: 28–38 (11 vedle sebe), 1–10 (10 vedle sebe) · řada 10: 1–10 (10 vedle sebe), 30–38 (9 vedle sebe), 13 · řada 11: 1–13 (13 vedle sebe), 27–38 (12 vedle sebe) · řada 12: 15–21 (7 vedle sebe), 1–5 (5 vedle sebe)",
+   "good_seats": 110,
+   "best_block": 12,
+   "detail": "řada 7: 26–35 (10 vedle sebe), 1–9 (9 vedle sebe) · řada 8: 30–38 (9 vedle sebe), 1–9 (9 vedle sebe) · řada 9: 28–38 (11 vedle sebe), 1–10 (10 vedle sebe) · řada 10: 1–10 (10 vedle sebe), 30–38 (9 vedle sebe) · řada 11: 27–38 (12 vedle sebe), 1–11 (11 vedle sebe) · řada 12: 17–21 (5 vedle sebe), 1–5 (5 vedle sebe)",
    "late": true,
    "match": true
   },
@@ -1556,26 +1514,26 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 278,
+   "free_regular": 271,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
     "2": 23,
     "3": 29,
     "4": 32,
-    "5": 29,
-    "6": 19,
+    "5": 25,
+    "6": 17,
     "7": 18,
     "8": 21,
     "9": 20,
     "10": 23,
     "11": 28,
-    "12": 13
+    "12": 12
    },
    "max_row": 12,
-   "good_seats": 123,
+   "good_seats": 122,
    "best_block": 14,
-   "detail": "řada 7: 26–35 (10 vedle sebe), 1–8 (8 vedle sebe) · řada 8: 1–12 (12 vedle sebe), 30–38 (9 vedle sebe) · řada 9: 29–38 (10 vedle sebe), 1–10 (10 vedle sebe) · řada 10: 1–12 (12 vedle sebe), 28–38 (11 vedle sebe) · řada 11: 25–38 (14 vedle sebe), 1–14 (14 vedle sebe) · řada 12: 14–21 (8 vedle sebe), 3–7 (5 vedle sebe)",
+   "detail": "řada 7: 26–35 (10 vedle sebe), 1–8 (8 vedle sebe) · řada 8: 1–12 (12 vedle sebe), 30–38 (9 vedle sebe) · řada 9: 29–38 (10 vedle sebe), 1–10 (10 vedle sebe) · řada 10: 1–12 (12 vedle sebe), 28–38 (11 vedle sebe) · řada 11: 25–38 (14 vedle sebe), 1–14 (14 vedle sebe) · řada 12: 15–21 (7 vedle sebe), 3–7 (5 vedle sebe)",
    "late": false,
    "match": false
   },
@@ -1599,14 +1557,14 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 212,
+   "free_regular": 210,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
     "2": 23,
     "3": 29,
     "4": 29,
-    "5": 18,
+    "5": 16,
     "6": 12,
     "7": 14,
     "8": 16,
@@ -1642,7 +1600,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 189,
+   "free_regular": 181,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -1650,17 +1608,17 @@
     "3": 29,
     "4": 25,
     "5": 18,
-    "6": 15,
+    "6": 13,
     "7": 15,
     "8": 9,
     "9": 12,
-    "10": 11,
-    "11": 9
+    "10": 8,
+    "11": 6
    },
    "max_row": 12,
-   "good_seats": 56,
+   "good_seats": 50,
    "best_block": 8,
-   "detail": "řada 7: 28–35 (8 vedle sebe), 1–7 (7 vedle sebe) · řada 8: 34–38 (5 vedle sebe), 1–4 (4 vedle sebe) · řada 9: 33–38 (6 vedle sebe), 1–6 (6 vedle sebe) · řada 10: 1–6 (6 vedle sebe), 34–38 (5 vedle sebe) · řada 11: 1–5 (5 vedle sebe), 35–38 (4 vedle sebe)",
+   "detail": "řada 7: 28–35 (8 vedle sebe), 1–7 (7 vedle sebe) · řada 8: 34–38 (5 vedle sebe), 1–4 (4 vedle sebe) · řada 9: 33–38 (6 vedle sebe), 1–6 (6 vedle sebe) · řada 10: 34–38 (5 vedle sebe), 1–3 (3 vedle sebe) · řada 11: 35–38 (4 vedle sebe), 1–2",
    "late": false,
    "match": false
   },
@@ -1684,7 +1642,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 203,
+   "free_regular": 201,
    "free_accessible": 5,
    "per_row": {
     "1": 23,
@@ -1696,14 +1654,14 @@
     "7": 13,
     "8": 17,
     "9": 15,
-    "10": 15,
+    "10": 13,
     "11": 11,
     "12": 2
    },
    "max_row": 12,
-   "good_seats": 73,
+   "good_seats": 71,
    "best_block": 9,
-   "detail": "řada 7: 1–7 (7 vedle sebe), 30–35 (6 vedle sebe) · řada 8: 1–9 (9 vedle sebe), 31–38 (8 vedle sebe) · řada 9: 31–38 (8 vedle sebe), 1–7 (7 vedle sebe) · řada 10: 1–8 (8 vedle sebe), 32–38 (7 vedle sebe) · řada 11: 33–38 (6 vedle sebe), 1–5 (5 vedle sebe) · řada 12: 21, 2",
+   "detail": "řada 7: 1–7 (7 vedle sebe), 30–35 (6 vedle sebe) · řada 8: 1–9 (9 vedle sebe), 31–38 (8 vedle sebe) · řada 9: 31–38 (8 vedle sebe), 1–7 (7 vedle sebe) · řada 10: 32–38 (7 vedle sebe), 1–6 (6 vedle sebe) · řada 11: 33–38 (6 vedle sebe), 1–5 (5 vedle sebe) · řada 12: 21, 2",
    "late": true,
    "match": true
   },
@@ -1727,7 +1685,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 290,
+   "free_regular": 287,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -1737,16 +1695,16 @@
     "5": 21,
     "6": 26,
     "7": 23,
-    "8": 26,
+    "8": 25,
     "9": 25,
-    "10": 25,
+    "10": 23,
     "11": 23,
     "12": 14
    },
    "max_row": 12,
-   "good_seats": 136,
+   "good_seats": 133,
    "best_block": 14,
-   "detail": "řada 7: 24–35 (12 vedle sebe), 1–11 (11 vedle sebe) · řada 8: 26–38 (13 vedle sebe), 1–13 (13 vedle sebe) · řada 9: 25–38 (14 vedle sebe), 1–11 (11 vedle sebe) · řada 10: 26–38 (13 vedle sebe), 1–12 (12 vedle sebe) · řada 11: 1–12 (12 vedle sebe), 28–38 (11 vedle sebe) · řada 12: 15–21 (7 vedle sebe), 1–7 (7 vedle sebe)",
+   "detail": "řada 7: 24–35 (12 vedle sebe), 1–11 (11 vedle sebe) · řada 8: 26–38 (13 vedle sebe), 1–12 (12 vedle sebe) · řada 9: 25–38 (14 vedle sebe), 1–11 (11 vedle sebe) · řada 10: 1–12 (12 vedle sebe), 28–38 (11 vedle sebe) · řada 11: 1–12 (12 vedle sebe), 28–38 (11 vedle sebe) · řada 12: 15–21 (7 vedle sebe), 1–7 (7 vedle sebe)",
    "late": true,
    "match": true
   },
@@ -1770,7 +1728,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 285,
+   "free_regular": 283,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -1783,13 +1741,13 @@
     "8": 23,
     "9": 21,
     "10": 23,
-    "11": 29,
+    "11": 27,
     "12": 11
    },
    "max_row": 12,
-   "good_seats": 127,
-   "best_block": 15,
-   "detail": "řada 7: 26–35 (10 vedle sebe), 1–10 (10 vedle sebe) · řada 8: 1–12 (12 vedle sebe), 28–38 (11 vedle sebe) · řada 9: 28–38 (11 vedle sebe), 1–10 (10 vedle sebe) · řada 10: 1–12 (12 vedle sebe), 28–38 (11 vedle sebe) · řada 11: 24–38 (15 vedle sebe), 1–13 (13 vedle sebe), 16 · řada 12: 1–7 (7 vedle sebe), 14–17 (4 vedle sebe)",
+   "good_seats": 125,
+   "best_block": 13,
+   "detail": "řada 7: 26–35 (10 vedle sebe), 1–10 (10 vedle sebe) · řada 8: 1–12 (12 vedle sebe), 28–38 (11 vedle sebe) · řada 9: 28–38 (11 vedle sebe), 1–10 (10 vedle sebe) · řada 10: 1–12 (12 vedle sebe), 28–38 (11 vedle sebe) · řada 11: 26–38 (13 vedle sebe), 1–13 (13 vedle sebe), 16 · řada 12: 1–7 (7 vedle sebe), 14–17 (4 vedle sebe)",
    "late": false,
    "match": false
   },
@@ -1813,26 +1771,26 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 240,
+   "free_regular": 229,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
     "2": 23,
     "3": 29,
-    "4": 32,
+    "4": 28,
     "5": 22,
     "6": 19,
     "7": 17,
-    "8": 17,
+    "8": 16,
     "9": 17,
-    "10": 20,
+    "10": 14,
     "11": 16,
     "12": 5
    },
    "max_row": 12,
-   "good_seats": 92,
-   "best_block": 10,
-   "detail": "řada 7: 1–9 (9 vedle sebe), 28–35 (8 vedle sebe) · řada 8: 29–38 (10 vedle sebe), 1–7 (7 vedle sebe) · řada 9: 1–9 (9 vedle sebe), 31–38 (8 vedle sebe) · řada 10: 29–38 (10 vedle sebe), 1–10 (10 vedle sebe) · řada 11: 30–38 (9 vedle sebe), 1–7 (7 vedle sebe) · řada 12: 1–3 (3 vedle sebe), 20–21",
+   "good_seats": 85,
+   "best_block": 9,
+   "detail": "řada 7: 1–9 (9 vedle sebe), 28–35 (8 vedle sebe) · řada 8: 30–38 (9 vedle sebe), 1–7 (7 vedle sebe) · řada 9: 1–9 (9 vedle sebe), 31–38 (8 vedle sebe) · řada 10: 1–8 (8 vedle sebe), 33–38 (6 vedle sebe) · řada 11: 30–38 (9 vedle sebe), 1–7 (7 vedle sebe) · řada 12: 1–3 (3 vedle sebe), 20–21",
    "late": false,
    "match": false
   },
@@ -1856,26 +1814,26 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 235,
+   "free_regular": 228,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
     "2": 23,
     "3": 29,
     "4": 32,
-    "5": 24,
+    "5": 22,
     "6": 18,
-    "7": 20,
-    "8": 17,
+    "7": 18,
+    "8": 14,
     "9": 16,
     "10": 15,
     "11": 17,
     "12": 1
    },
    "max_row": 12,
-   "good_seats": 86,
-   "best_block": 11,
-   "detail": "řada 7: 1–11 (11 vedle sebe), 27–35 (9 vedle sebe) · řada 8: 1–9 (9 vedle sebe), 31–38 (8 vedle sebe) · řada 9: 31–38 (8 vedle sebe), 1–8 (8 vedle sebe) · řada 10: 1–8 (8 vedle sebe), 33–38 (6 vedle sebe), 11 · řada 11: 1–9 (9 vedle sebe), 31–38 (8 vedle sebe) · řada 12: 17",
+   "good_seats": 81,
+   "best_block": 9,
+   "detail": "řada 7: 27–35 (9 vedle sebe), 1–9 (9 vedle sebe) · řada 8: 31–38 (8 vedle sebe), 1–6 (6 vedle sebe) · řada 9: 31–38 (8 vedle sebe), 1–8 (8 vedle sebe) · řada 10: 1–8 (8 vedle sebe), 33–38 (6 vedle sebe), 11 · řada 11: 1–9 (9 vedle sebe), 31–38 (8 vedle sebe) · řada 12: 17",
    "late": false,
    "match": false
   },
@@ -1899,26 +1857,26 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 237,
+   "free_regular": 231,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
     "2": 23,
     "3": 29,
-    "4": 32,
+    "4": 29,
     "5": 20,
     "6": 18,
     "7": 16,
     "8": 17,
     "9": 14,
     "10": 15,
-    "11": 22,
-    "12": 8
+    "11": 20,
+    "12": 7
    },
    "max_row": 12,
-   "good_seats": 92,
+   "good_seats": 89,
    "best_block": 11,
-   "detail": "řada 7: 28–35 (8 vedle sebe), 1–8 (8 vedle sebe) · řada 8: 1–9 (9 vedle sebe), 31–38 (8 vedle sebe) · řada 9: 32–38 (7 vedle sebe), 1–7 (7 vedle sebe) · řada 10: 1–8 (8 vedle sebe), 32–38 (7 vedle sebe) · řada 11: 28–38 (11 vedle sebe), 1–11 (11 vedle sebe) · řada 12: 1–5 (5 vedle sebe), 19–21 (3 vedle sebe)",
+   "detail": "řada 7: 28–35 (8 vedle sebe), 1–8 (8 vedle sebe) · řada 8: 1–9 (9 vedle sebe), 31–38 (8 vedle sebe) · řada 9: 32–38 (7 vedle sebe), 1–7 (7 vedle sebe) · řada 10: 1–8 (8 vedle sebe), 32–38 (7 vedle sebe) · řada 11: 28–38 (11 vedle sebe), 1–9 (9 vedle sebe) · řada 12: 1–4 (4 vedle sebe), 19–21 (3 vedle sebe)",
    "late": true,
    "match": true
   },
@@ -1942,26 +1900,26 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 343,
+   "free_regular": 334,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
     "2": 23,
     "3": 29,
     "4": 32,
-    "5": 32,
+    "5": 30,
     "6": 29,
-    "7": 29,
+    "7": 27,
     "8": 33,
     "9": 32,
-    "10": 29,
-    "11": 32,
+    "10": 26,
+    "11": 30,
     "12": 20
    },
    "max_row": 12,
-   "good_seats": 175,
+   "good_seats": 168,
    "best_block": 17,
-   "detail": "řada 7: 21–35 (15 vedle sebe), 1–14 (14 vedle sebe) · řada 8: 22–38 (17 vedle sebe), 1–16 (16 vedle sebe) · řada 9: 23–38 (16 vedle sebe), 1–16 (16 vedle sebe) · řada 10: 1–17 (17 vedle sebe), 28–38 (11 vedle sebe), 24 · řada 11: 1–17 (17 vedle sebe), 24–38 (15 vedle sebe) · řada 12: 11–21 (11 vedle sebe), 1–9 (9 vedle sebe)",
+   "detail": "řada 7: 21–35 (15 vedle sebe), 1–12 (12 vedle sebe) · řada 8: 22–38 (17 vedle sebe), 1–16 (16 vedle sebe) · řada 9: 23–38 (16 vedle sebe), 1–16 (16 vedle sebe) · řada 10: 1–14 (14 vedle sebe), 28–38 (11 vedle sebe), 24 · řada 11: 24–38 (15 vedle sebe), 1–15 (15 vedle sebe) · řada 12: 11–21 (11 vedle sebe), 1–9 (9 vedle sebe)",
    "late": true,
    "match": true
   },
@@ -1985,7 +1943,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 350,
+   "free_regular": 344,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -1998,13 +1956,13 @@
     "8": 32,
     "9": 31,
     "10": 31,
-    "11": 38,
+    "11": 32,
     "12": 21
    },
    "max_row": 12,
-   "good_seats": 184,
-   "best_block": 38,
-   "detail": "řada 7: 1–16 (16 vedle sebe), 21–35 (15 vedle sebe) · řada 8: 1–17 (17 vedle sebe), 24–38 (15 vedle sebe) · řada 9: 1–16 (16 vedle sebe), 24–38 (15 vedle sebe) · řada 10: 1–17 (17 vedle sebe), 25–38 (14 vedle sebe) · řada 11: 1–38 (38 vedle sebe) · řada 12: 1–21 (21 vedle sebe)",
+   "good_seats": 178,
+   "best_block": 21,
+   "detail": "řada 7: 1–16 (16 vedle sebe), 21–35 (15 vedle sebe) · řada 8: 1–17 (17 vedle sebe), 24–38 (15 vedle sebe) · řada 9: 1–16 (16 vedle sebe), 24–38 (15 vedle sebe) · řada 10: 1–17 (17 vedle sebe), 25–38 (14 vedle sebe) · řada 11: 23–38 (16 vedle sebe), 1–16 (16 vedle sebe) · řada 12: 1–21 (21 vedle sebe)",
    "late": false,
    "match": false
   },
@@ -2028,7 +1986,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 339,
+   "free_regular": 333,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -2036,18 +1994,18 @@
     "3": 29,
     "4": 32,
     "5": 32,
-    "6": 30,
+    "6": 28,
     "7": 25,
-    "8": 29,
-    "9": 31,
-    "10": 32,
+    "8": 28,
+    "9": 29,
+    "10": 31,
     "11": 32,
     "12": 21
    },
    "max_row": 12,
-   "good_seats": 170,
+   "good_seats": 166,
    "best_block": 21,
-   "detail": "řada 7: 1–13 (13 vedle sebe), 24–35 (12 vedle sebe) · řada 8: 1–15 (15 vedle sebe), 25–38 (14 vedle sebe) · řada 9: 1–17 (17 vedle sebe), 25–38 (14 vedle sebe) · řada 10: 1–17 (17 vedle sebe), 24–38 (15 vedle sebe) · řada 11: 1–18 (18 vedle sebe), 25–38 (14 vedle sebe) · řada 12: 1–21 (21 vedle sebe)",
+   "detail": "řada 7: 1–13 (13 vedle sebe), 24–35 (12 vedle sebe) · řada 8: 25–38 (14 vedle sebe), 1–14 (14 vedle sebe) · řada 9: 1–15 (15 vedle sebe), 25–38 (14 vedle sebe) · řada 10: 1–16 (16 vedle sebe), 24–38 (15 vedle sebe) · řada 11: 1–18 (18 vedle sebe), 25–38 (14 vedle sebe) · řada 12: 1–21 (21 vedle sebe)",
    "late": false,
    "match": false
   },
@@ -2071,7 +2029,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 259,
+   "free_regular": 257,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -2082,15 +2040,15 @@
     "6": 20,
     "7": 19,
     "8": 19,
-    "9": 21,
+    "9": 19,
     "10": 21,
     "11": 22,
     "12": 7
    },
    "max_row": 12,
-   "good_seats": 109,
+   "good_seats": 107,
    "best_block": 11,
-   "detail": "řada 7: 26–35 (10 vedle sebe), 1–9 (9 vedle sebe) · řada 8: 1–10 (10 vedle sebe), 30–38 (9 vedle sebe) · řada 9: 28–38 (11 vedle sebe), 1–10 (10 vedle sebe) · řada 10: 1–11 (11 vedle sebe), 29–38 (10 vedle sebe) · řada 11: 28–38 (11 vedle sebe), 1–11 (11 vedle sebe) · řada 12: 19–21 (3 vedle sebe), 1–3 (3 vedle sebe), 13",
+   "detail": "řada 7: 26–35 (10 vedle sebe), 1–9 (9 vedle sebe) · řada 8: 1–10 (10 vedle sebe), 30–38 (9 vedle sebe) · řada 9: 1–10 (10 vedle sebe), 30–38 (9 vedle sebe) · řada 10: 1–11 (11 vedle sebe), 29–38 (10 vedle sebe) · řada 11: 28–38 (11 vedle sebe), 1–11 (11 vedle sebe) · řada 12: 19–21 (3 vedle sebe), 1–3 (3 vedle sebe), 13",
    "late": true,
    "match": true
   },
@@ -2114,7 +2072,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 325,
+   "free_regular": 321,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -2122,8 +2080,8 @@
     "3": 29,
     "4": 32,
     "5": 32,
-    "6": 29,
-    "7": 30,
+    "6": 27,
+    "7": 28,
     "8": 26,
     "9": 26,
     "10": 28,
@@ -2131,9 +2089,9 @@
     "12": 17
    },
    "max_row": 12,
-   "good_seats": 157,
+   "good_seats": 155,
    "best_block": 15,
-   "detail": "řada 7: 21–35 (15 vedle sebe), 1–15 (15 vedle sebe) · řada 8: 25–38 (14 vedle sebe), 1–12 (12 vedle sebe) · řada 9: 25–38 (14 vedle sebe), 1–12 (12 vedle sebe) · řada 10: 1–15 (15 vedle sebe), 26–38 (13 vedle sebe) · řada 11: 24–38 (15 vedle sebe), 1–15 (15 vedle sebe) · řada 12: 14–21 (8 vedle sebe), 1–8 (8 vedle sebe), 11",
+   "detail": "řada 7: 21–35 (15 vedle sebe), 1–13 (13 vedle sebe) · řada 8: 25–38 (14 vedle sebe), 1–12 (12 vedle sebe) · řada 9: 25–38 (14 vedle sebe), 1–12 (12 vedle sebe) · řada 10: 1–15 (15 vedle sebe), 26–38 (13 vedle sebe) · řada 11: 24–38 (15 vedle sebe), 1–15 (15 vedle sebe) · řada 12: 14–21 (8 vedle sebe), 1–8 (8 vedle sebe), 11",
    "late": true,
    "match": true
   },
@@ -2200,7 +2158,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 337,
+   "free_regular": 334,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -2210,16 +2168,16 @@
     "5": 32,
     "6": 31,
     "7": 27,
-    "8": 28,
+    "8": 27,
     "9": 30,
     "10": 30,
-    "11": 33,
+    "11": 31,
     "12": 19
    },
    "max_row": 12,
-   "good_seats": 167,
+   "good_seats": 164,
    "best_block": 17,
-   "detail": "řada 7: 1–14 (14 vedle sebe), 23–35 (13 vedle sebe) · řada 8: 1–14 (14 vedle sebe), 26–38 (13 vedle sebe), 16 · řada 9: 24–38 (15 vedle sebe), 1–15 (15 vedle sebe) · řada 10: 24–38 (15 vedle sebe), 1–15 (15 vedle sebe) · řada 11: 1–17 (17 vedle sebe), 23–38 (16 vedle sebe) · řada 12: 12–21 (10 vedle sebe), 1–9 (9 vedle sebe)",
+   "detail": "řada 7: 1–14 (14 vedle sebe), 23–35 (13 vedle sebe) · řada 8: 1–14 (14 vedle sebe), 26–38 (13 vedle sebe) · řada 9: 24–38 (15 vedle sebe), 1–15 (15 vedle sebe) · řada 10: 24–38 (15 vedle sebe), 1–15 (15 vedle sebe) · řada 11: 1–17 (17 vedle sebe), 25–38 (14 vedle sebe) · řada 12: 12–21 (10 vedle sebe), 1–9 (9 vedle sebe)",
    "late": false,
    "match": false
   },
@@ -2372,7 +2330,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 336,
+   "free_regular": 333,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -2382,16 +2340,16 @@
     "5": 32,
     "6": 26,
     "7": 26,
-    "8": 32,
+    "8": 29,
     "9": 29,
     "10": 32,
     "11": 33,
     "12": 19
    },
    "max_row": 12,
-   "good_seats": 171,
+   "good_seats": 168,
    "best_block": 17,
-   "detail": "řada 7: 1–14 (14 vedle sebe), 24–35 (12 vedle sebe) · řada 8: 23–38 (16 vedle sebe), 1–16 (16 vedle sebe) · řada 9: 24–38 (15 vedle sebe), 1–14 (14 vedle sebe) · řada 10: 1–17 (17 vedle sebe), 25–38 (14 vedle sebe), 23 · řada 11: 1–17 (17 vedle sebe), 23–38 (16 vedle sebe) · řada 12: 1–10 (10 vedle sebe), 13–21 (9 vedle sebe)",
+   "detail": "řada 7: 1–14 (14 vedle sebe), 24–35 (12 vedle sebe) · řada 8: 1–16 (16 vedle sebe), 26–38 (13 vedle sebe) · řada 9: 24–38 (15 vedle sebe), 1–14 (14 vedle sebe) · řada 10: 1–17 (17 vedle sebe), 25–38 (14 vedle sebe), 23 · řada 11: 1–17 (17 vedle sebe), 23–38 (16 vedle sebe) · řada 12: 1–10 (10 vedle sebe), 13–21 (9 vedle sebe)",
    "late": false,
    "match": false
   },
@@ -2415,7 +2373,7 @@
     "subbed"
    ],
    "hall_size": 385,
-   "free_regular": 231,
+   "free_regular": 229,
    "free_accessible": 6,
    "per_row": {
     "1": 23,
@@ -2429,12 +2387,12 @@
     "9": 18,
     "10": 17,
     "11": 18,
-    "12": 8
+    "12": 6
    },
    "max_row": 12,
-   "good_seats": 92,
+   "good_seats": 90,
    "best_block": 10,
-   "detail": "řada 7: 27–35 (9 vedle sebe), 1–7 (7 vedle sebe) · řada 8: 1–8 (8 vedle sebe), 32–38 (7 vedle sebe) · řada 9: 30–38 (9 vedle sebe), 1–9 (9 vedle sebe) · řada 10: 1–9 (9 vedle sebe), 31–38 (8 vedle sebe) · řada 11: 1–10 (10 vedle sebe), 31–38 (8 vedle sebe) · řada 12: 18–21 (4 vedle sebe), 1–4 (4 vedle sebe)",
+   "detail": "řada 7: 27–35 (9 vedle sebe), 1–7 (7 vedle sebe) · řada 8: 1–8 (8 vedle sebe), 32–38 (7 vedle sebe) · řada 9: 30–38 (9 vedle sebe), 1–9 (9 vedle sebe) · řada 10: 1–9 (9 vedle sebe), 31–38 (8 vedle sebe) · řada 11: 1–10 (10 vedle sebe), 31–38 (8 vedle sebe) · řada 12: 18–21 (4 vedle sebe), 1–2",
    "late": true,
    "match": true
   },
